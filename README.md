@@ -1,5 +1,6 @@
 # Consulta de margens consignáveis
 
-Demonstração em Python de um fluxo de consulta de margens em contexto municipal. O projeto processa dados fictícios em lote, registra os resultados no SQLite e exporta uma planilha Excel. A execução é local e usa uma fonte simulada.
+Projeto em Python e Selenium para consulta de margens em um portal municipal autorizado, com processamento em lote, SQLite, exportação para Excel e sincronização opcional com Google Sheets. Inclui uma demonstração local com dados fictícios.
 
-[Documentação e instruções para executar](consulta-margens-prefeitura/README.md)
+- [Código da automação](consulta-margens-prefeitura/pref_poa.py)
+- [Como executar a demonstração e configurar a automação](consulta-margens-prefeitura/README.md)
